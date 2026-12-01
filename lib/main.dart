@@ -1,19 +1,17 @@
 import 'package:flutter/material.dart';
+import 'package:my_app/homepage.dart';
 
 void main() {
   runApp(MyApp());
 }
+
 class MyApp extends StatelessWidget {
   const new({super.key});
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      home: Material(
-        child: Container(
-          child: Center(
-            child: Text("suiii")))
-      ),
+      home: Homepage(),
     );
   }
 }
