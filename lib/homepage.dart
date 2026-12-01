@@ -7,8 +7,8 @@ class Homepage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     String name = "CR7";
-    return  Material(
-        child: Center (
+    return  Scaffold(
+        body: Center (
             child: Text("suiii by $name")),
       );
   }
