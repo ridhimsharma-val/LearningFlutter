@@ -8,8 +8,13 @@ class Homepage extends StatelessWidget {
   Widget build(BuildContext context) {
     String name = "CR7";
     return  Scaffold(
+      appBar: AppBar(
+        title: Center(
+          child: Text("GOAT")) ,
+      ),
         body: Center (
             child: Text("suiii by $name")),
+     drawer: Drawer(),
       );
   }
 }
