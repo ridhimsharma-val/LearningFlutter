@@ -17,6 +17,7 @@ class MyApp extends StatelessWidget {
       darkTheme: ThemeData(
         brightness: Brightness.dark,
       ),
+      initialRoute: "/",  //can give any page as initial route using this
       routes: {
         "/":(context) => Loginpage(),
         "/homepage" :(context) => Homepage(),
