@@ -19,11 +19,32 @@ class Loginpage extends StatelessWidget {
               ),
             ),
           ),
+          SizedBox(height: 40),
           Image.asset(
-            "assets/images/Ronaldo body.jpg",
-            height: 600,
-            width: 450,
+            "assets/images/ronaldo landscape.jpg",
+            height: 300,
+            width: 650,
             fit: BoxFit.fill,
+          ),
+          Padding(
+            padding: const EdgeInsets.symmetric(vertical: 30, horizontal: 500),
+            child: Column(
+              children: [
+                TextFormField(
+                  decoration: InputDecoration(
+                    hintText: "Enter your Name",
+                    labelText: "Name:",
+                  ),
+                ),
+                TextFormField(
+                  obscureText: true,
+                  decoration: InputDecoration(
+                    hintText: "Enter his number of goals",
+                    labelText: "Goals,",
+                  ),
+                ),
+              ],
+            ),
           ),
         ],
       ),
