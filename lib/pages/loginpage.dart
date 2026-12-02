@@ -56,7 +56,7 @@ class Loginpage extends StatelessWidget {
               onPressed: () {
                 print("Suiii");
               },
-              style: TextButton.styleFrom(),
+              style: TextButton.styleFrom(minimumSize: Size(100, 50)),
               child: Text("CR7"),
             ),
           ],
