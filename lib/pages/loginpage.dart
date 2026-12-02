@@ -6,7 +6,8 @@ class Loginpage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Material(
-      child: Center(
+      child: Column(
+      children:[ Center(
         child: Text(
         "Login Page",
         style: TextStyle(
@@ -15,6 +16,9 @@ class Loginpage extends StatelessWidget {
           color: Colors.pink,
         ),
         )),
+        Image.asset("assets/images/Ronaldo body.jpg"),
+      ],
+      ),
     );
   }
 }
