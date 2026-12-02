@@ -9,6 +9,7 @@ class Loginpage extends StatelessWidget {
       color: Colors.white, //bg color
       child: Column(
         children: [
+          SizedBox(height: 40),
           Center(
             child: Text(
               "Login Page",
@@ -40,11 +41,19 @@ class Loginpage extends StatelessWidget {
                   obscureText: true,
                   decoration: InputDecoration(
                     hintText: "Enter his number of goals",
-                    labelText: "Goals,",
+                    labelText: "Goals:",
                   ),
                 ),
               ],
             ),
+          ),
+          SizedBox(height: 20),
+          ElevatedButton(
+            onPressed: () {
+              print("Suiii");
+            },
+            style: TextButton.styleFrom(),
+            child: Text("CR7"),
           ),
         ],
       ),
