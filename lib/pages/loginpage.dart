@@ -7,55 +7,60 @@ class Loginpage extends StatelessWidget {
   Widget build(BuildContext context) {
     return Material(
       color: Colors.white, //bg color
-      child: Column(
-        children: [
-          SizedBox(height: 40),
-          Center(
-            child: Text(
-              "Login Page",
-              style: TextStyle(
-                fontSize: 30,
-                fontWeight: FontWeight.bold,
-                color: Colors.pink,
+      child: SingleChildScrollView(
+        child: Column(
+          children: [
+            SizedBox(height: 40),
+            Center(
+              child: Text(
+                "Login Page",
+                style: TextStyle(
+                  fontSize: 30,
+                  fontWeight: FontWeight.bold,
+                  color: Colors.pink,
+                ),
               ),
             ),
-          ),
-          SizedBox(height: 40),
-          Image.asset(
-            "assets/images/ronaldo landscape.jpg",
-            height: 300,
-            width: 650,
-            fit: BoxFit.fill,
-          ),
-          Padding(
-            padding: const EdgeInsets.symmetric(vertical: 30, horizontal: 500),
-            child: Column(
-              children: [
-                TextFormField(
-                  decoration: InputDecoration(
-                    hintText: "Enter your Name",
-                    labelText: "Name:",
-                  ),
-                ),
-                TextFormField(
-                  obscureText: true,
-                  decoration: InputDecoration(
-                    hintText: "Enter his number of goals",
-                    labelText: "Goals:",
-                  ),
-                ),
-              ],
+            SizedBox(height: 40),
+            Image.asset(
+              "assets/images/ronaldo landscape.jpg",
+              height: 300,
+              width: 650,
+              fit: BoxFit.fill,
             ),
-          ),
-          SizedBox(height: 20),
-          ElevatedButton(
-            onPressed: () {
-              print("Suiii");
-            },
-            style: TextButton.styleFrom(),
-            child: Text("CR7"),
-          ),
-        ],
+            Padding(
+              padding: const EdgeInsets.symmetric(
+                vertical: 30,
+                horizontal: 500,
+              ),
+              child: Column(
+                children: [
+                  TextFormField(
+                    decoration: InputDecoration(
+                      hintText: "Enter your Name",
+                      labelText: "Name:",
+                    ),
+                  ),
+                  TextFormField(
+                    obscureText: true,
+                    decoration: InputDecoration(
+                      hintText: "Enter his number of goals",
+                      labelText: "Goals:",
+                    ),
+                  ),
+                ],
+              ),
+            ),
+            SizedBox(height: 20),
+            ElevatedButton(
+              onPressed: () {
+                print("Suiii");
+              },
+              style: TextButton.styleFrom(),
+              child: Text("CR7"),
+            ),
+          ],
+        ),
       ),
     );
   }
