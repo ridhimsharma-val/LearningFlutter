@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:my_app/pages/homepage.dart';
+import 'package:my_app/utils/routes.dart';
 
 class Loginpage extends StatelessWidget {
   const new({super.key});
@@ -54,7 +56,7 @@ class Loginpage extends StatelessWidget {
             SizedBox(height: 20),
             ElevatedButton(
               onPressed: () {
-                print("Suiii");
+                Navigator.pushNamed(context, MyRoutes.homeRoute);
               },
               style: TextButton.styleFrom(minimumSize: Size(100, 50)),
               child: Text("CR7"),
