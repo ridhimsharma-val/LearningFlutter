@@ -9,6 +9,7 @@ class Loginpage extends StatefulWidget {
 }
 
 class _LoginpageState extends State<Loginpage> {
+  String name = "";
   @override
   Widget build(BuildContext context) {
     return Material(
@@ -19,7 +20,7 @@ class _LoginpageState extends State<Loginpage> {
             SizedBox(height: 40),
             Center(
               child: Text(
-                "Login Page",
+                "Welcome $name",
                 style: TextStyle(
                   fontSize: 30,
                   fontWeight: FontWeight.bold,
@@ -46,6 +47,10 @@ class _LoginpageState extends State<Loginpage> {
                       hintText: "Enter your Name",
                       labelText: "Name:",
                     ),
+                    onChanged: (value) {
+                      name = value;
+                      setState(() {});
+                    },
                   ),
                   TextFormField(
                     obscureText: true,
