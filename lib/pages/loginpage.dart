@@ -79,16 +79,19 @@ class _LoginpageState extends State<Loginpage> {
                 alignment: Alignment.center,
                 decoration: BoxDecoration(
                   color: Colors.pink,
+                  //shape: changeButton?BoxShape.circle:BoxShape.rectangle,
                   borderRadius: BorderRadius.circular(changeButton ? 50 : 8),
                 ),
-                child: Text(
-                  "Suiii",
-                  style: TextStyle(
-                    color: Colors.white,
-                    fontWeight: FontWeight.bold,
-                    fontSize: 18,
-                  ),
-                ),
+                child: changeButton
+                    ? Icon(Icons.sports_football)
+                    : Text(
+                        "Suiii",
+                        style: TextStyle(
+                          color: Colors.white,
+                          fontWeight: FontWeight.bold,
+                          fontSize: 18,
+                        ),
+                      ),
               ),
             ),
             // ElevatedButton(
