@@ -14,7 +14,7 @@ class _LoginpageState extends State<Loginpage> {
   final _formkey = GlobalKey<FormState>();
 
   moveToHome(BuildContext context) async {
-    if(_formkey.currentState?.validate() ?? false){
+    if (_formkey.currentState?.validate() ?? false) {
       setState(() {
         changeButton = true;
       });
@@ -84,9 +84,9 @@ class _LoginpageState extends State<Loginpage> {
                       ),
                       validator: (value) {
                         if (value == null || value.isEmpty) {
-                          return "Password cannot be empty";
-                        } else if (value.length < 6) {
-                          return "Password length should be atleast 6";
+                          return "Goals cannot be empty";
+                        } else if (value.length < 3) {
+                          return "Goals number should be atleast 3 digit";
                         }
                         return null;
                       },
