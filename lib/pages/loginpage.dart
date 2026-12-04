@@ -65,7 +65,10 @@ class _LoginpageState extends State<Loginpage> {
             ),
             SizedBox(height: 20),
             Material(
+              color: Colors.pink,
+              borderRadius: BorderRadius.circular(changeButton ? 50 : 8),
               child: InkWell(
+
                 onTap: () async {
                   setState(() {
                     changeButton = true;
@@ -73,17 +76,12 @@ class _LoginpageState extends State<Loginpage> {
                   await Future.delayed(Duration(seconds: 1));
                   Navigator.pushNamed(context, MyRoutes.homeRoute);
                 },
-              
+
                 child: AnimatedContainer(
                   duration: Duration(seconds: 1),
                   height: 50,
                   width: changeButton ? 50 : 150,
                   alignment: Alignment.center,
-                  decoration: BoxDecoration(
-                    color: Colors.pink,
-                    //shape: changeButton?BoxShape.circle:BoxShape.rectangle,
-                    borderRadius: BorderRadius.circular(changeButton ? 50 : 8),
-                  ),
                   child: changeButton
                       ? Icon(Icons.sports_soccer, color: Colors.white)
                       : Text(
