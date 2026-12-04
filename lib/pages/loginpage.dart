@@ -66,8 +66,16 @@ class _LoginpageState extends State<Loginpage> {
             Container(
               height: 50,
               width: 150,
+              alignment: Alignment.center,
               color: Colors.pink,
-              child: Text("Suiii", style: TextStyle(color: Colors.white)),
+              child: Text(
+                "Suiii",
+                style: TextStyle(
+                  color: Colors.white,
+                  fontWeight: FontWeight.bold,
+                  fontSize: 18,
+                ),
+              ),
             ),
             // ElevatedButton(
             //   onPressed: () {
