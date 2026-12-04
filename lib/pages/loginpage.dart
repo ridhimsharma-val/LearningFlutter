@@ -10,6 +10,7 @@ class Loginpage extends StatefulWidget {
 
 class _LoginpageState extends State<Loginpage> {
   String name = "";
+  bool changeButton = false;
   @override
   Widget build(BuildContext context) {
     return Material(
@@ -65,7 +66,10 @@ class _LoginpageState extends State<Loginpage> {
             SizedBox(height: 20),
             InkWell(
               onTap: () {
-                Navigator.pushNamed(context, MyRoutes.homeRoute);
+                setState(() {
+                  changeButton = true;
+                });
+                //Navigator.pushNamed(context, MyRoutes.homeRoute);
               },
 
               child: AnimatedContainer(
