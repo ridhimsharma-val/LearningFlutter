@@ -68,13 +68,15 @@ class _LoginpageState extends State<Loginpage> {
               color: Colors.pink,
               borderRadius: BorderRadius.circular(changeButton ? 50 : 8),
               child: InkWell(
-
                 onTap: () async {
                   setState(() {
                     changeButton = true;
                   });
                   await Future.delayed(Duration(seconds: 1));
-                  Navigator.pushNamed(context, MyRoutes.homeRoute);
+                  await Navigator.pushNamed(context, MyRoutes.homeRoute);
+                  setState(() {
+                    changeButton = false;
+                  });
                 },
 
                 child: AnimatedContainer(
