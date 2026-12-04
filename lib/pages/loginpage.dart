@@ -64,35 +64,37 @@ class _LoginpageState extends State<Loginpage> {
               ),
             ),
             SizedBox(height: 20),
-            InkWell(
-              onTap: () async {
-                setState(() {
-                  changeButton = true;
-                });
-                await Future.delayed(Duration(seconds: 1));
-                Navigator.pushNamed(context, MyRoutes.homeRoute);
-              },
-
-              child: AnimatedContainer(
-                duration: Duration(seconds: 1),
-                height: 50,
-                width: changeButton ? 50 : 150,
-                alignment: Alignment.center,
-                decoration: BoxDecoration(
-                  color: Colors.pink,
-                  //shape: changeButton?BoxShape.circle:BoxShape.rectangle,
-                  borderRadius: BorderRadius.circular(changeButton ? 50 : 8),
-                ),
-                child: changeButton
-                    ? Icon(Icons.sports_soccer, color: Colors.white)
-                    : Text(
-                        "Suiii",
-                        style: TextStyle(
-                          color: Colors.white,
-                          fontWeight: FontWeight.bold,
-                          fontSize: 18,
+            Material(
+              child: InkWell(
+                onTap: () async {
+                  setState(() {
+                    changeButton = true;
+                  });
+                  await Future.delayed(Duration(seconds: 1));
+                  Navigator.pushNamed(context, MyRoutes.homeRoute);
+                },
+              
+                child: AnimatedContainer(
+                  duration: Duration(seconds: 1),
+                  height: 50,
+                  width: changeButton ? 50 : 150,
+                  alignment: Alignment.center,
+                  decoration: BoxDecoration(
+                    color: Colors.pink,
+                    //shape: changeButton?BoxShape.circle:BoxShape.rectangle,
+                    borderRadius: BorderRadius.circular(changeButton ? 50 : 8),
+                  ),
+                  child: changeButton
+                      ? Icon(Icons.sports_soccer, color: Colors.white)
+                      : Text(
+                          "Suiii",
+                          style: TextStyle(
+                            color: Colors.white,
+                            fontWeight: FontWeight.bold,
+                            fontSize: 18,
+                          ),
                         ),
-                      ),
+                ),
               ),
             ),
             // ElevatedButton(
