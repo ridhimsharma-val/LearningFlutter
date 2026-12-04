@@ -63,13 +63,19 @@ class _LoginpageState extends State<Loginpage> {
               ),
             ),
             SizedBox(height: 20),
-            ElevatedButton(
-              onPressed: () {
-                Navigator.pushNamed(context, MyRoutes.homeRoute);
-              },
-              style: TextButton.styleFrom(minimumSize: Size(100, 50)),
-              child: Text("CR7"),
+            Container(
+              height: 50,
+              width: 150,
+              color: Colors.pink,
+              child: Text("Suiii", style: TextStyle(color: Colors.white)),
             ),
+            // ElevatedButton(
+            //   onPressed: () {
+            //     Navigator.pushNamed(context, MyRoutes.homeRoute);
+            //   },
+            //   style: TextButton.styleFrom(minimumSize: Size(100, 50)),
+            //   child: Text("CR7"),
+            // ),
           ],
         ),
       ),
