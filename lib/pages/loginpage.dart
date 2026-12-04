@@ -12,6 +12,20 @@ class _LoginpageState extends State<Loginpage> {
   String name = "";
   bool changeButton = false;
   final _formkey = GlobalKey<FormState>();
+
+  moveToHome(BuildContext context) async {
+    if(_formkey.currentState?.validate() ?? false){
+      setState(() {
+        changeButton = true;
+      });
+      await Future.delayed(Duration(seconds: 1));
+      await Navigator.pushNamed(context, MyRoutes.homeRoute);
+      setState(() {
+        changeButton = false;
+      });
+    }
+  }
+
   @override
   Widget build(BuildContext context) {
     return Material(
@@ -51,6 +65,12 @@ class _LoginpageState extends State<Loginpage> {
                         hintText: "Enter your Name",
                         labelText: "Name:",
                       ),
+                      validator: (value) {
+                        if (value == null || value.isEmpty) {
+                          return "Username cannot be empty";
+                        }
+                        return null;
+                      },
                       onChanged: (value) {
                         name = value;
                         setState(() {});
@@ -62,6 +82,14 @@ class _LoginpageState extends State<Loginpage> {
                         hintText: "Enter his number of goals",
                         labelText: "Goals:",
                       ),
+                      validator: (value) {
+                        if (value == null || value.isEmpty) {
+                          return "Password cannot be empty";
+                        } else if (value.length < 6) {
+                          return "Password length should be atleast 6";
+                        }
+                        return null;
+                      },
                     ),
                   ],
                 ),
@@ -71,16 +99,7 @@ class _LoginpageState extends State<Loginpage> {
                 color: Colors.pink,
                 borderRadius: BorderRadius.circular(changeButton ? 50 : 8),
                 child: InkWell(
-                  onTap: () async {
-                    setState(() {
-                      changeButton = true;
-                    });
-                    await Future.delayed(Duration(seconds: 1));
-                    await Navigator.pushNamed(context, MyRoutes.homeRoute);
-                    setState(() {
-                      changeButton = false;
-                    });
-                  },
+                  onTap: () => moveToHome(context),
 
                   child: AnimatedContainer(
                     duration: Duration(seconds: 1),
