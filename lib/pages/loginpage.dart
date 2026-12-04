@@ -83,7 +83,7 @@ class _LoginpageState extends State<Loginpage> {
                   borderRadius: BorderRadius.circular(changeButton ? 50 : 8),
                 ),
                 child: changeButton
-                    ? Icon(Icons.sports_football)
+                    ? Icon(Icons.sports_soccer, color: Colors.white)
                     : Text(
                         "Suiii",
                         style: TextStyle(
