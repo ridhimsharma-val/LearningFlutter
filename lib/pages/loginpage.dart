@@ -75,11 +75,11 @@ class _LoginpageState extends State<Loginpage> {
               child: AnimatedContainer(
                 duration: Duration(seconds: 1),
                 height: 50,
-                width: 150,
+                width: changeButton ? 50 : 150,
                 alignment: Alignment.center,
                 decoration: BoxDecoration(
                   color: Colors.pink,
-                  borderRadius: BorderRadius.circular(15),
+                  borderRadius: BorderRadius.circular(changeButton ? 50 : 8),
                 ),
                 child: Text(
                   "Suiii",
