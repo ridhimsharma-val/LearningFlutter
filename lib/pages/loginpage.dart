@@ -67,7 +67,10 @@ class _LoginpageState extends State<Loginpage> {
               height: 50,
               width: 150,
               alignment: Alignment.center,
-              color: Colors.pink,
+              decoration: BoxDecoration(
+                color: Colors.pink,
+                borderRadius: BorderRadius.circular(15),
+              ),
               child: Text(
                 "Suiii",
                 style: TextStyle(
