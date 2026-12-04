@@ -63,20 +63,26 @@ class _LoginpageState extends State<Loginpage> {
               ),
             ),
             SizedBox(height: 20),
-            Container(
-              height: 50,
-              width: 150,
-              alignment: Alignment.center,
-              decoration: BoxDecoration(
-                color: Colors.pink,
-                borderRadius: BorderRadius.circular(15),
-              ),
-              child: Text(
-                "Suiii",
-                style: TextStyle(
-                  color: Colors.white,
-                  fontWeight: FontWeight.bold,
-                  fontSize: 18,
+            InkWell(
+              onTap: () {
+                Navigator.pushNamed(context, MyRoutes.homeRoute);
+              },
+              
+              child: Container(
+                height: 50,
+                width: 150,
+                alignment: Alignment.center,
+                decoration: BoxDecoration(
+                  color: Colors.pink,
+                  borderRadius: BorderRadius.circular(15),
+                ),
+                child: Text(
+                  "Suiii",
+                  style: TextStyle(
+                    color: Colors.white,
+                    fontWeight: FontWeight.bold,
+                    fontSize: 18,
+                  ),
                 ),
               ),
             ),
