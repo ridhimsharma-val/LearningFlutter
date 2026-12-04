@@ -65,11 +65,12 @@ class _LoginpageState extends State<Loginpage> {
             ),
             SizedBox(height: 20),
             InkWell(
-              onTap: () {
+              onTap: () async {
                 setState(() {
                   changeButton = true;
                 });
-                //Navigator.pushNamed(context, MyRoutes.homeRoute);
+                await Future.delayed(Duration(seconds: 1));
+                Navigator.pushNamed(context, MyRoutes.homeRoute);
               },
 
               child: AnimatedContainer(
