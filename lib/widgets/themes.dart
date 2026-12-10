@@ -11,5 +11,7 @@ class MyThemes {
       iconTheme: IconThemeData(color: Colors.black),
       titleTextStyle: GoogleFonts.lato(color: Colors.black, fontSize: 20),
     ),
-  ); 
+  );
+
+  static ThemeData darkTheme() => ThemeData(brightness: Brightness.dark);
 }
