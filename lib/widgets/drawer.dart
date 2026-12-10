@@ -21,9 +21,22 @@ class MyDrawer extends StatelessWidget {
               ),
             ),
           ),
+
           ListTile(
             leading: Icon(CupertinoIcons.home),
             title: Text("Home", textScaleFactor: 1.2),
+          ),
+          ListTile(
+            leading: Icon(CupertinoIcons.group),
+            title: Text("Clubs", textScaleFactor: 1.2),
+          ),
+          ListTile(
+            leading: Icon(CupertinoIcons.chart_bar),
+            title: Text("Records", textScaleFactor: 1.2),
+          ),
+          ListTile(
+            leading: Icon(CupertinoIcons.speaker),
+            title: Text("Larp", textScaleFactor: 1.2),
           ),
         ],
       ),
