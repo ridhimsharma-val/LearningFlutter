@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:google_fonts/google_fonts.dart';
 import 'package:my_app/pages/homepage.dart';
 import 'package:my_app/pages/loginpage.dart';
 import 'package:my_app/utils/routes.dart';
