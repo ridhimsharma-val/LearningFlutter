@@ -3,6 +3,7 @@ import 'package:google_fonts/google_fonts.dart';
 import 'package:my_app/pages/homepage.dart';
 import 'package:my_app/pages/loginpage.dart';
 import 'package:my_app/utils/routes.dart';
+import 'package:my_app/widgets/themes.dart';
 
 void main() {
   runApp(MyApp());
@@ -16,8 +17,8 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       themeMode: ThemeMode.light,
-      theme: 
-      darkTheme: ThemeData(brightness: Brightness.dark),
+      theme: MyThemes.lightTheme(),
+      darkTheme: MyThemes.darkTheme(),
       initialRoute:
           MyRoutes.homeRoute, //can give any page as initial route using this
       routes: {
