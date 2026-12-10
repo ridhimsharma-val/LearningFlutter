@@ -1,3 +1,4 @@
+import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 
 class MyDrawer extends StatelessWidget {
@@ -19,6 +20,10 @@ class MyDrawer extends StatelessWidget {
                 backgroundImage: NetworkImage(imageUrl),
               ),
             ),
+          ),
+          ListTile(
+            leading: Icon(CupertinoIcons.home),
+            title: Text("Home", textScaleFactor: 1.2),
           ),
         ],
       ),
