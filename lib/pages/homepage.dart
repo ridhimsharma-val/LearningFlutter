@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:my_app/widgets/drawer.dart';
 
 
 class Homepage extends StatelessWidget {
@@ -15,7 +16,7 @@ class Homepage extends StatelessWidget {
       ),
         body: Center (
             child: Text("suiii by $name")),
-     drawer: Drawer(),
+     drawer: MyDrawer(),
       );
   }
 }
