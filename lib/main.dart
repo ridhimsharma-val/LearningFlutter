@@ -16,16 +16,7 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       themeMode: ThemeMode.light,
-      theme: ThemeData(
-        primarySwatch: Colors.pink,
-        fontFamily: GoogleFonts.lato().fontFamily,
-        appBarTheme: AppBarTheme(
-          elevation: 1,
-          backgroundColor: Colors.white,
-          iconTheme: IconThemeData(color: Colors.black),
-          titleTextStyle: GoogleFonts.lato(color: Colors.black, fontSize: 20),
-        ),
-      ),
+      theme: 
       darkTheme: ThemeData(brightness: Brightness.dark),
       initialRoute:
           MyRoutes.homeRoute, //can give any page as initial route using this
