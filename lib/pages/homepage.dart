@@ -10,7 +10,6 @@ class Homepage extends StatelessWidget {
     String name = "CR7";
     return  Scaffold(
       appBar: AppBar(
-        backgroundColor: Colors.pink,
         title: Center(
           child: Text("GOAT")) ,
       ),
