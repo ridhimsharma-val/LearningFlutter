@@ -23,11 +23,7 @@ class MyApp extends StatelessWidget {
           elevation: 1,
           backgroundColor: Colors.white,
           iconTheme: IconThemeData(color: Colors.black),
-          titleTextStyle: GoogleFonts.lato(
-            color: Colors.black,
-            fontSize: 20,
-            fontWeight: FontWeight.bold,
-          ),
+          titleTextStyle: GoogleFonts.lato(color: Colors.black, fontSize: 20),
         ),
       ),
       darkTheme: ThemeData(brightness: Brightness.dark),
