@@ -1,5 +1,5 @@
 class Item {
-  final String id;
+  final num id;
   final String name;
   final String desc;
   final num price;
@@ -17,7 +17,7 @@ class Item {
 
   final products = [
     Item(
-      id: "hello1",
+      id: 1,
       name: "iphone duo",
       desc: "foldable phone",
       price: 300000,
