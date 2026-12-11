@@ -3,6 +3,7 @@ import 'package:flutter/services.dart';
 import 'package:my_app/models/catalogue.dart';
 import 'package:my_app/widgets/drawer.dart';
 import 'package:my_app/widgets/item_widget.dart';
+import 'dart:convert';
 
 class Homepage extends StatefulWidget {
   const new({super.key});
@@ -19,7 +20,10 @@ class _HomepageState extends State<Homepage> {
   }
 
   loadData() async {
-    var catalogjson= await rootBundle.loadString("assets/files/cataolgue.json");
+    var catalogjson = await rootBundle.loadString(
+      "assets/files/cataolgue.json",
+    );
+    var decodedData = jsonDecode(catalogjson);
   }
 
   @override
