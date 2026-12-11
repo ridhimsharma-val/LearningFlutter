@@ -1,3 +1,16 @@
+class CatalogModel{
+  final items = [
+    Item(
+      id: 1,
+      name: "iphone duo",
+      desc: "foldable phone",
+      price: 300000,
+      color: "#33505a",
+      image: "https://media-ik.croma.com/Croma%20Assets/Communication/Mobiles/Images/324961_0_tMpMUqbNZ.png?updatedAt=1789031807110",
+    ),
+  ];
+}
+
 class Item {
   final num id;
   final String name;
@@ -15,14 +28,5 @@ class Item {
     required this.image,
   });
 
-  final products = [
-    Item(
-      id: 1,
-      name: "iphone duo",
-      desc: "foldable phone",
-      price: 300000,
-      color: "#33505a",
-      image: "https://media-ik.croma.com/Croma%20Assets/Communication/Mobiles/Images/324961_0_tMpMUqbNZ.png?updatedAt=1789031807110",
-    ),
-  ];
+  
 }
