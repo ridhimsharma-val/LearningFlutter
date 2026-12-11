@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:my_app/models/catalogue.dart';
 import 'package:my_app/widgets/drawer.dart';
+import 'package:my_app/widgets/item_widget.dart';
 
 class Homepage extends StatelessWidget {
   const new({super.key});
