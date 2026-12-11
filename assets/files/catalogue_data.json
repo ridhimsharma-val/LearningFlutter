@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "iPhone 16",
+    "desc": "128GB smartphone",
+    "price": 79999,
+    "color": "#33505A",
+    "image": "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=800"
+  },
+  {
+    "id": 2,
+    "name": "MacBook Air",
+    "desc": "13-inch lightweight laptop",
+    "price": 99999,
+    "color": "#C0C0C0",
+    "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800"
+  },
+  {
+    "id": 3,
+    "name": "AirPods Pro",
+    "desc": "Wireless noise-cancelling earbuds",
+    "price": 24999,
+    "color": "#F5F5F5",
+    "image": "https://images.unsplash.com/photo-1603351154351-5e2d0600bb77?w=800"
+  },
+  {
+    "id": 4,
+    "name": "Apple Watch",
+    "desc": "Smartwatch with fitness tracking",
+    "price": 32999,
+    "color": "#222222",
+    "image": "https://images.unsplash.com/photo-1434493789847-2f02dc6ca35d?w=800"
+  },
+  {
+    "id": 5,
+    "name": "iPad Air",
+    "desc": "10.9-inch tablet",
+    "price": 59999,
+    "color": "#7A8B99",
+    "image": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=800"
+  },
+  {
+    "id": 6,
+    "name": "Sony Headphones",
+    "desc": "Over-ear wireless headphones",
+    "price": 8999,
+    "color": "#111111",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800"
+  }
+]
