@@ -1,5 +1,5 @@
 class CatalogModel{
-  final items = [
+  static final items = [
     Item(
       id: 1,
       name: "iphone duo",

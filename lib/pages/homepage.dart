@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:my_app/models/catalogue.dart';
 import 'package:my_app/widgets/drawer.dart';
-
 
 class Homepage extends StatelessWidget {
   const new({super.key});
@@ -8,14 +8,15 @@ class Homepage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     String name = "CR7";
-    return  Scaffold(
-      appBar: AppBar(
-        title: Center(
-          child: Text("GOAT")) ,
+    return Scaffold(
+      appBar: AppBar(title: Center(child: Text("GOAT"))),
+      body: ListView.builder(
+        itemCount: CatalogModel.items.length,
+        itemBuilder: (context, index) {
+          return ItemWidget();
+        },
       ),
-        body: Center (
-            child: Text("suiii by $name")),
-     drawer: MyDrawer(),
-      );
+      drawer: MyDrawer(),
+    );
   }
 }
