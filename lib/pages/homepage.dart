@@ -3,6 +3,7 @@ import 'package:flutter/services.dart';
 import 'package:my_app/models/catalogue.dart';
 import 'package:my_app/widgets/drawer.dart';
 import 'package:my_app/widgets/item_widget.dart';
+
 import 'dart:convert';
 
 class Homepage extends StatefulWidget {
@@ -24,6 +25,7 @@ class _HomepageState extends State<Homepage> {
       "assets/files/cataolgue.json",
     );
     var decodedData = jsonDecode(catalogjson);
+    var productsData = decodedData["products"];
   }
 
   @override
