@@ -12,7 +12,11 @@ class ItemWidget extends StatelessWidget {
       leading: Image.network(item.image),
       title: Text(item.name),
       subtitle: Text(item.desc),
-      trailing: Text("\$${item.price}"),
+      trailing: Text(
+        "\$${item.price}",
+        textScaleFactor: 1.2,
+        style: TextStyle(color: Colors.pink, fontWeight: FontWeight.bold),
+      ),
     );
   }
 }
