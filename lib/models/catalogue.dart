@@ -1,10 +1,10 @@
-class CatalogModel{
+class CatalogModel {
   static final items = [
     Item(
       id: 1,
       name: "iphone duo",
       desc: "foldable phone",
-      price: 300000,
+      price: 999,
       color: "#33505a",
       image: "https://media-ik.croma.com/Croma%20Assets/Communication/Mobiles/Images/324961_0_tMpMUqbNZ.png?updatedAt=1789031807110",
     ),
@@ -27,6 +27,4 @@ class Item {
     required this.color,
     required this.image,
   });
-
-  
 }

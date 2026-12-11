@@ -56,7 +56,7 @@ class _LoginpageState extends State<Loginpage> {
               Padding(
                 padding: const EdgeInsets.symmetric(
                   vertical: 30,
-                  horizontal: 500,
+                  horizontal: 30,
                 ),
                 child: Column(
                   children: [

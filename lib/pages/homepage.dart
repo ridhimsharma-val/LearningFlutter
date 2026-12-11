@@ -8,7 +8,6 @@ class Homepage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    String name = "CR7";
     return Scaffold(
       appBar: AppBar(title: Center(child: Text("GOAT"))),
       body: Padding(
@@ -16,9 +15,7 @@ class Homepage extends StatelessWidget {
         child: ListView.builder(
           itemCount: CatalogModel.items.length,
           itemBuilder: (context, index) {
-            return ItemWidget(
-              item: CatalogModel.items[index],
-            );
+            return ItemWidget(item: CatalogModel.items[index]);
           },
         ),
       ),
