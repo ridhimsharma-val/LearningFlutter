@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:my_app/models/catalogue.dart';
 import 'package:my_app/widgets/drawer.dart';
 import 'package:my_app/widgets/item_widget.dart';
@@ -17,8 +18,8 @@ class _HomepageState extends State<Homepage> {
     loadData();
   }
 
-  loadData(){
-    
+  loadData() async {
+    var catalogjson= await rootBundle.loadString("assets/files/cataolgue.json");
   }
 
   @override
