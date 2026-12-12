@@ -59,7 +59,11 @@ class _HomepageState extends State<Homepage> {
                     shape: RoundedRectangleBorder(
                       borderRadius: BorderRadius.circular(10),
                     ),
-                    child: GridTile(child: Image.network(item.image)),
+                    child: GridTile(
+                      header: Text(item.name),
+                      footer: Text(item.price.toString()),
+                      child: Image.network(item.image),
+                    ),
                   );
                 },
                 itemCount: CatalogModel.items.length,
