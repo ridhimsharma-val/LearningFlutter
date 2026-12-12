@@ -26,6 +26,10 @@ class _HomepageState extends State<Homepage> {
     );
     var decodedData = jsonDecode(catalogjson);
     var productsData = decodedData["products"];
+    CatalogModel.items =
+        List.from(productsData) // catalog mode which already contains a list we putted the list we get fromproducts data in it and mapped it with oour mapping given and at last converted it to list also
+            .map<Item>((item) => Item.fromMap(item))
+            .toList();
   }
 
   @override
