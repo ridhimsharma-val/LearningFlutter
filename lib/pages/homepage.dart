@@ -49,7 +49,7 @@ class _HomepageState extends State<Homepage> {
             //     },
             //   )
             ? GridView.builder(
-              gridDelegate: gridDelegate,
+              gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(crossAxisCount: 2),  //number of items in 1 row
               itemBuilder: itemBuilder,
               itemCount: CatalogModel.items.length,
               )
