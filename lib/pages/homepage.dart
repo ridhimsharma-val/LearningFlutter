@@ -49,11 +49,18 @@ class _HomepageState extends State<Homepage> {
             //     },
             //   )
             ? GridView.builder(
-              gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(crossAxisCount: 2),  //number of items in 1 row
-              itemBuilder: itemBuilder,
-              itemCount: CatalogModel.items.length,
+                gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+                  crossAxisCount: 2,
+                ), //number of items in 1 row
+                itemBuilder: (context, index) {
+                  final item = CatalogModel.items[index];
+                  return GridTile(child: Image.network(item.image));
+                },
+                itemCount: CatalogModel.items.length,
               )
-            : Center(child: CircularProgressIndicator()),    // if empty then do this
+            : Center(
+                child: CircularProgressIndicator(),
+              ), // if empty then do this
       ),
       drawer: MyDrawer(),
     );
