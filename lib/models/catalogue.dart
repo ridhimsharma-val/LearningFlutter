@@ -29,7 +29,7 @@ class Item {
   });
 
   factory Item.fromMap(Map<String, dynamic> map) {
-    // tellin to take values from map
+    // tellin to take values from map    , map se class bnaya
     return Item(
       id: map["id"],
       name: map["name"],
@@ -39,4 +39,13 @@ class Item {
       image: map["image"],
     );
   }
+  toMap() => {
+    // class se map
+    "id": id,
+    "name": name,
+    "desc": desc,
+    "price": price,
+    "color": color,
+    "image": image,
+  };
 }
