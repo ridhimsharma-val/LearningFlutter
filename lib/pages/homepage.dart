@@ -51,6 +51,8 @@ class _HomepageState extends State<Homepage> {
             ? GridView.builder(
                 gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
                   crossAxisCount: 2,
+                  mainAxisSpacing: 16,
+                  crossAxisSpacing: 16,
                 ), //number of items in 1 row
                 itemBuilder: (context, index) {
                   final item = CatalogModel.items[index];
@@ -60,7 +62,13 @@ class _HomepageState extends State<Homepage> {
                       borderRadius: BorderRadius.circular(10),
                     ),
                     child: GridTile(
-                      header: Text(item.name),
+                      header: Container(
+                        decoration: BoxDecoration(color: Colors.pink),
+                        child: Text(
+                          item.name,
+                          style: TextStyle(color: Colors.white),
+                        ),
+                      ),
                       footer: Text(item.price.toString()),
                       child: Image.network(item.image),
                     ),
