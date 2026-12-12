@@ -64,12 +64,20 @@ class _HomepageState extends State<Homepage> {
                     child: GridTile(
                       header: Container(
                         decoration: BoxDecoration(color: Colors.pink),
+                        padding: const EdgeInsets.all(12), // compiler kopata chljaega that it will not be changed so no rebeuildin type shii
                         child: Text(
                           item.name,
                           style: TextStyle(color: Colors.white),
                         ),
                       ),
-                      footer: Text(item.price.toString()),
+                      footer: Container(
+                        decoration: BoxDecoration(color: Colors.black),
+                        padding: const EdgeInsets.all(12),
+                        child: Text(
+                          item.price.toString(),
+                          style: TextStyle(color: Colors.white),
+                        ),
+                      ),
                       child: Image.network(item.image),
                     ),
                   );
