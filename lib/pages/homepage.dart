@@ -54,7 +54,13 @@ class _HomepageState extends State<Homepage> {
                 ), //number of items in 1 row
                 itemBuilder: (context, index) {
                   final item = CatalogModel.items[index];
-                  return GridTile(child: Image.network(item.image));
+                  return Card(
+                    clipBehavior: Clip.antiAlias,
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(10),
+                    ),
+                    child: GridTile(child: Image.network(item.image)),
+                  );
                 },
                 itemCount: CatalogModel.items.length,
               )
