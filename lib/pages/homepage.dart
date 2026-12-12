@@ -41,14 +41,19 @@ class _HomepageState extends State<Homepage> {
       appBar: AppBar(title: Center(child: Text("GOAT"))),
       body: Padding(
         padding: const EdgeInsets.all(16.0),
-        child: (CatalogModel.items != null && CatalogModel.items.isNotEmpty)
-            ? ListView.builder(
-                itemCount: CatalogModel.items.length,
-                itemBuilder: (context, index) {
-                  return ItemWidget(item: CatalogModel.items[index]);
-                },
+        child: (CatalogModel.items.isNotEmpty)
+            // ? ListView.builder(
+            //     itemCount: CatalogModel.items.length,
+            //     itemBuilder: (context, index) {
+            //       return ItemWidget(item: CatalogModel.items[index]);
+            //     },
+            //   )
+            ? GridView.builder(
+              gridDelegate: gridDelegate,
+              itemBuilder: itemBuilder,
+              itemCount: CatalogModel.items.length,
               )
-            : Center(child: CircularProgressIndicator()),
+            : Center(child: CircularProgressIndicator()),    // if empty then do this
       ),
       drawer: MyDrawer(),
     );
