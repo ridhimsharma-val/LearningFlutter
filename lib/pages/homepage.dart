@@ -159,11 +159,13 @@ class CatalogItem extends StatelessWidget {
     return VxBox(
       child: Row(
         children: [
-          Image.network(catalog.image).box.p16
+          Image.network(catalog.image).box.p8.rounded
               .color(MyThemes.creamColor)
-              .make(),
+              .make()
+              .w(200)
+              .p16(), //outside padding
         ],
       ),
-    ).white.square(100).roundedLg.make().py(16); //p:padding, y:vertical
+    ).white.square(200).roundedLg.make().py(16); //p:padding, y:vertical
   }
 }
