@@ -3,6 +3,7 @@ import 'package:flutter/services.dart';
 import 'package:my_app/models/catalogue.dart';
 import 'package:my_app/widgets/drawer.dart';
 import 'package:my_app/widgets/item_widget.dart';
+import 'package:my_app/widgets/themes.dart';
 
 import 'dart:convert';
 
@@ -99,12 +100,28 @@ class _HomepageState extends State<Homepage> {
           // will use velocity x dependency to code
           padding: Vx.m32, // similar to edge insets
           child: Column(
-            children: [
-              "Catalog App".text.make(), //similar to Text("Catalog App")
-            ],
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [CatalogHeader()],
           ),
         ),
       ),
+    );
+  }
+}
+
+class CatalogHeader extends StatelessWidget {
+  const new({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        "Catalog App".text.xl5.bold
+            .color(MyThemes.bluishColor)
+            .make(), //similar to Text("Catalog App")
+        "Trending Products".text.xl2.make(),
+      ],
     );
   }
 }
