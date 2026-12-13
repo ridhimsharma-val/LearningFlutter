@@ -3,7 +3,9 @@ import 'package:flutter/services.dart';
 import 'package:my_app/models/catalogue.dart';
 import 'package:my_app/widgets/drawer.dart';
 import 'package:my_app/widgets/item_widget.dart';
+
 import 'dart:convert';
+
 import 'package:velocity_x/velocity_x.dart';
 
 class Homepage extends StatefulWidget {
@@ -29,8 +31,10 @@ class _HomepageState extends State<Homepage> {
     var productsData = decodedData;
     CatalogModel.items =
         List.from(productsData) // catalog mode which already contains a list we putted the list we get fromproducts data in it and mapped it with oour mapping given and at last converted it to list also
-            .map<Item>((item) => Item.fromMap(item))     // converted product that we getting to item object
-            .toList();  //converted result back to list
+            .map<Item>(
+              (item) => Item.fromMap(item),
+            ) // converted product that we getting to item object
+            .toList(); //converted result back to list
     setState(() {});
   }
 
@@ -38,57 +42,69 @@ class _HomepageState extends State<Homepage> {
   Widget build(BuildContext context) {
     //final dummyList = List.generate(10, (index) => CatalogModel.items[0]);
     return Scaffold(
-      appBar: AppBar(title: Center(child: Text("GOAT"))),
-      body: Padding(
-        padding: const EdgeInsets.all(16.0),
-        child: (CatalogModel.items.isNotEmpty)
-            // ? ListView.builder(
-            //     itemCount: CatalogModel.items.length,
-            //     itemBuilder: (context, index) {
-            //       return ItemWidget(item: CatalogModel.items[index]);
-            //     },
-            //   )
-            ? GridView.builder(
-                gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
-                  crossAxisCount: 2,
-                  mainAxisSpacing: 16,
-                  crossAxisSpacing: 16,
-                ), //number of items in 1 row
-                itemBuilder: (context, index) {
-                  final item = CatalogModel.items[index];
-                  return Card(
-                    clipBehavior: Clip.antiAlias,
-                    shape: RoundedRectangleBorder(
-                      borderRadius: BorderRadius.circular(10),
-                    ),
-                    child: GridTile(
-                      header: Container(
-                        decoration: BoxDecoration(color: Colors.pink),
-                        padding: const EdgeInsets.all(12), // compiler kopata chljaega that it will not be changed so no rebeuildin type shii
-                        child: Text(
-                          item.name,
-                          style: TextStyle(color: Colors.white),
-                        ),
-                      ),
-                      footer: Container(
-                        decoration: BoxDecoration(color: Colors.black),
-                        padding: const EdgeInsets.all(12),
-                        child: Text(
-                          item.price.toString(),
-                          style: TextStyle(color: Colors.white),
-                        ),
-                      ),
-                      child: Image.network(item.image),
-                    ),
-                  );
-                },
-                itemCount: CatalogModel.items.length,
-              )
-            : Center(
-                child: CircularProgressIndicator(),
-              ), // if empty then do this
+      // appBar: AppBar(title: Center(child: Text("GOAT"))),
+      // body: Padding(
+      //   padding: const EdgeInsets.all(16.0),
+      //   child: (CatalogModel.items.isNotEmpty)
+      //       // ? ListView.builder(
+      //       //     itemCount: CatalogModel.items.length,
+      //       //     itemBuilder: (context, index) {
+      //       //       return ItemWidget(item: CatalogModel.items[index]);
+      //       //     },
+      //       //   )
+
+      //       ? GridView.builder(
+      //           gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+      //             crossAxisCount: 2,
+      //             mainAxisSpacing: 16,
+      //             crossAxisSpacing: 16,
+      //           ), //number of items in 1 row
+      //           itemBuilder: (context, index) {
+      //             final item = CatalogModel.items[index];
+      //             return Card(
+      //               clipBehavior: Clip.antiAlias,
+      //               shape: RoundedRectangleBorder(
+      //                 borderRadius: BorderRadius.circular(10),
+      //               ),
+      //               child: GridTile(
+      //                 header: Container(
+      //                   decoration: BoxDecoration(color: Colors.pink),
+      //                   padding: const EdgeInsets.all(12), // compiler kopata chljaega that it will not be changed so no rebeuildin type shii
+      //                   child: Text(
+      //                     item.name,
+      //                     style: TextStyle(color: Colors.white),
+      //                   ),
+      //                 ),
+      //                 footer: Container(
+      //                   decoration: BoxDecoration(color: Colors.black),
+      //                   padding: const EdgeInsets.all(12),
+      //                   child: Text(
+      //                     item.price.toString(),
+      //                     style: TextStyle(color: Colors.white),
+      //                   ),
+      //                 ),
+      //                 child: Image.network(item.image),
+      //               ),
+      //             );
+      //           },
+      //           itemCount: CatalogModel.items.length,
+      //         )
+      //       : Center(
+      //           child: CircularProgressIndicator(),
+      //         ), // if empty then do this
+      // ),
+      // drawer: MyDrawer(),
+      body: SafeArea(
+        child: Container(
+          // will use velocity x dependency to code
+          padding: Vx.m32, // similar to edge insets
+          child: Column(
+            children: [
+              "Catalog App".text.make(), //similar to Text("Catalog App")
+            ],
+          ),
+        ),
       ),
-      drawer: MyDrawer(),
     );
   }
 }
