@@ -28,7 +28,7 @@ class Item {
     required this.image,
   });
 
-  factory Item.fromMap(Map<String, dynamic> map) {
+  factory Item.fromMap(Map<String, dynamic> map) {           //factory constructor to convert a JSON map into an actual object
     // tellin to take values from map    , map se class bnaya
     return Item(
       id: map["id"],
@@ -40,7 +40,7 @@ class Item {
     );
   }
   toMap() => {
-    // class se map
+    // class se map  (item backto map)
     "id": id,
     "name": name,
     "desc": desc,

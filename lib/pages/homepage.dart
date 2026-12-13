@@ -29,8 +29,8 @@ class _HomepageState extends State<Homepage> {
     var productsData = decodedData;
     CatalogModel.items =
         List.from(productsData) // catalog mode which already contains a list we putted the list we get fromproducts data in it and mapped it with oour mapping given and at last converted it to list also
-            .map<Item>((item) => Item.fromMap(item))
-            .toList();
+            .map<Item>((item) => Item.fromMap(item))     // converted product that we getting to item object
+            .toList();  //converted result back to list
     setState(() {});
   }
 
