@@ -156,9 +156,14 @@ class CatalogItem extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return VxBox(child: Row(children: [Image.network(catalog.image)])).white
-        .square(100)
-        .make()
-        .py(16); //p:padding, y:vertical
+    return VxBox(
+      child: Row(
+        children: [
+          Image.network(catalog.image).box.p16
+              .color(MyThemes.creamColor)
+              .make(),
+        ],
+      ),
+    ).white.square(100).roundedLg.make().py(16); //p:padding, y:vertical
   }
 }
