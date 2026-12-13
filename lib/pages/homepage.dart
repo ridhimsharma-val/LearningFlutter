@@ -95,6 +95,7 @@ class _HomepageState extends State<Homepage> {
       //         ), // if empty then do this
       // ),
       // drawer: MyDrawer(),
+      backgroundColor: MyThemes.creamColor,
       body: SafeArea(
         child: Container(
           // will use velocity x dependency to code
@@ -155,6 +156,9 @@ class CatalogItem extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return VxBox().white.square(100).make();
+    return VxBox(child: Row(children: [Image.network(catalog.image)])).white
+        .square(100)
+        .make()
+        .py(16); //p:padding, y:vertical
   }
 }
