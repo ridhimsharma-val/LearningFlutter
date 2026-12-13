@@ -4,7 +4,7 @@ import 'package:google_fonts/google_fonts.dart';
 class MyThemes {
   static ThemeData lightTheme() => ThemeData(
     primarySwatch: Colors.pink,
-    fontFamily: GoogleFonts.lato().fontFamily,
+    fontFamily: GoogleFonts.poppins().fontFamily,
     appBarTheme: AppBarTheme(
       elevation: 1,
       backgroundColor: Colors.white,
@@ -14,4 +14,8 @@ class MyThemes {
   );
 
   static ThemeData darkTheme() => ThemeData(brightness: Brightness.dark);
+
+  //colors
+  static Color creamColor = Color(0xfff5f5f5);
+  static Color bluishColor = Color(0xff403b58);
 }
