@@ -101,7 +101,13 @@ class _HomepageState extends State<Homepage> {
           padding: Vx.m32, // similar to edge insets
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
-            children: [CatalogHeader()],
+            children: [
+              CatalogHeader(),
+              if (CatalogModel.items.isNotEmpty)
+                CatalogList()
+              else
+                Center(child: CircularProgressIndicator()),
+            ],
           ),
         ),
       ),
@@ -122,6 +128,21 @@ class CatalogHeader extends StatelessWidget {
             .make(), //similar to Text("Catalog App")
         "Trending Products".text.xl2.make(),
       ],
+    );
+  }
+}
+
+class CatalogList extends StatelessWidget {
+  const new({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return ListView.builder(
+      itemCount: CatalogModel.items.length,
+      itemBuilder: (context, index) {
+        final item = CatalogModel.items[index];
+        return CatalogItem(item);
+      },
     );
   }
 }
