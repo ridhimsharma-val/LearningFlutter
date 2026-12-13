@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:my_app/models/catalogue.dart';
-import 'package:my_app/pages/home_widgets/catalog_image.dart';
+import 'package:my_app/widgets/home_widgets/catalog_image.dart';
 import 'package:my_app/widgets/themes.dart';
 import 'package:velocity_x/velocity_x.dart';
 

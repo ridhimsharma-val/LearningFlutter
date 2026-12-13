@@ -1,9 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:my_app/models/catalogue.dart';
-import 'package:my_app/pages/home_widgets/catalog_header.dart';
-import 'package:my_app/pages/home_widgets/catalog_list.dart';
-import 'package:my_app/widgets/drawer.dart';
+import 'package:my_app/widgets/home_widgets/catalog_header.dart';
+import 'package:my_app/widgets/home_widgets/catalog_list.dart';
 import 'package:my_app/widgets/themes.dart';
 
 import 'dart:convert';
