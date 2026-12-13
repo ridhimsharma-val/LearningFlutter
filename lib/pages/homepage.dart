@@ -167,6 +167,18 @@ class CatalogItem extends StatelessWidget {
               children: [
                 catalog.name.text.lg.color(MyThemes.bluishColor).bold.make(),
                 catalog.desc.text.textStyle(context.captionStyle).make(),
+                ButtonBar(
+                  children: [
+                    "\$${catalog.price}".text.bold.xl.make(),
+                    ElevatedButton(
+                      onPressed: () {},
+                      style: ElevatedButton.styleFrom(
+                        backgroundColor: Colors.pink,
+                      ),
+                      child: "Buy".text.color(Colors.white).make(),
+                    ),
+                  ],
+                ),
               ],
             ),
           ),
