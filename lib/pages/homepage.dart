@@ -140,9 +140,20 @@ class CatalogList extends StatelessWidget {
     return ListView.builder(
       itemCount: CatalogModel.items.length,
       itemBuilder: (context, index) {
-        final item = CatalogModel.items[index];
-        return CatalogItem(item);
+        final catalog = CatalogModel.items[index];
+        return CatalogItem(catalog: catalog);
       },
     );
+  }
+}
+
+class CatalogItem extends StatelessWidget {
+  final Item catalog;
+
+  const CatalogItem({super.key, required this.catalog});
+
+  @override
+  Widget build(BuildContext context) {
+    return const Placeholder();
   }
 }
