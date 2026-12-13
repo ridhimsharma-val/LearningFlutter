@@ -107,7 +107,7 @@ class _HomepageState extends State<Homepage> {
               if (CatalogModel.items.isNotEmpty)
                 CatalogList().expand()
               else
-                Center(child: CircularProgressIndicator()),
+                CircularProgressIndicator().centered().expand(),    //expanded to make it in center
             ],
           ),
         ),
@@ -170,7 +170,7 @@ class CatalogItem extends StatelessWidget {
                 10.heightBox,
                 ButtonBar(
                   alignment: MainAxisAlignment.spaceBetween,
-                  buttonPadding: EdgeInsets.zero,
+                  buttonPadding: EdgeInsets.zero,   // didnt wanted the padding that was coming due to the alignment
                   children: [
                     "\$${catalog.price}".text.bold.xl.make(),
                     ElevatedButton(
