@@ -1,8 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:my_app/models/catalogue.dart';
+import 'package:my_app/pages/home_widgets/catalog_header.dart';
+import 'package:my_app/pages/home_widgets/catalog_list.dart';
 import 'package:my_app/widgets/drawer.dart';
-import 'package:my_app/widgets/item_widget.dart';
 import 'package:my_app/widgets/themes.dart';
 
 import 'dart:convert';
@@ -41,60 +42,7 @@ class _HomepageState extends State<Homepage> {
 
   @override
   Widget build(BuildContext context) {
-    //final dummyList = List.generate(10, (index) => CatalogModel.items[0]);
     return Scaffold(
-      // appBar: AppBar(title: Center(child: Text("GOAT"))),
-      // body: Padding(
-      //   padding: const EdgeInsets.all(16.0),
-      //   child: (CatalogModel.items.isNotEmpty)
-      //       // ? ListView.builder(
-      //       //     itemCount: CatalogModel.items.length,
-      //       //     itemBuilder: (context, index) {
-      //       //       return ItemWidget(item: CatalogModel.items[index]);
-      //       //     },
-      //       //   )
-
-      //       ? GridView.builder(
-      //           gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
-      //             crossAxisCount: 2,
-      //             mainAxisSpacing: 16,
-      //             crossAxisSpacing: 16,
-      //           ), //number of items in 1 row
-      //           itemBuilder: (context, index) {
-      //             final item = CatalogModel.items[index];
-      //             return Card(
-      //               clipBehavior: Clip.antiAlias,
-      //               shape: RoundedRectangleBorder(
-      //                 borderRadius: BorderRadius.circular(10),
-      //               ),
-      //               child: GridTile(
-      //                 header: Container(
-      //                   decoration: BoxDecoration(color: Colors.pink),
-      //                   padding: const EdgeInsets.all(12), // compiler kopata chljaega that it will not be changed so no rebeuildin type shii
-      //                   child: Text(
-      //                     item.name,
-      //                     style: TextStyle(color: Colors.white),
-      //                   ),
-      //                 ),
-      //                 footer: Container(
-      //                   decoration: BoxDecoration(color: Colors.black),
-      //                   padding: const EdgeInsets.all(12),
-      //                   child: Text(
-      //                     item.price.toString(),
-      //                     style: TextStyle(color: Colors.white),
-      //                   ),
-      //                 ),
-      //                 child: Image.network(item.image),
-      //               ),
-      //             );
-      //           },
-      //           itemCount: CatalogModel.items.length,
-      //         )
-      //       : Center(
-      //           child: CircularProgressIndicator(),
-      //         ), // if empty then do this
-      // ),
-      // drawer: MyDrawer(),
       backgroundColor: MyThemes.creamColor,
       body: SafeArea(
         child: Container(
@@ -116,92 +64,7 @@ class _HomepageState extends State<Homepage> {
   }
 }
 
-class CatalogHeader extends StatelessWidget {
-  const new({super.key});
 
-  @override
-  Widget build(BuildContext context) {
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        "Catalog App".text.xl5.bold
-            .color(MyThemes.bluishColor)
-            .make(), //similar to Text("Catalog App")
-        "Trending Products".text.xl2.make(),
-      ],
-    );
-  }
-}
 
-class CatalogList extends StatelessWidget {
-  const new({super.key});
 
-  @override
-  Widget build(BuildContext context) {
-    return ListView.builder(
-      shrinkWrap: true,
-      itemCount: CatalogModel.items.length,
-      itemBuilder: (context, index) {
-        final catalog = CatalogModel.items[index];
-        return CatalogItem(catalog: catalog);
-      },
-    );
-  }
-}
 
-class CatalogItem extends StatelessWidget {
-  final Item catalog;
-
-  const CatalogItem({super.key, required this.catalog});
-
-  @override
-  Widget build(BuildContext context) {
-    return VxBox(
-      child: Row(
-        children: [
-          CatalogImage(image: catalog.image),
-          Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              mainAxisAlignment: MainAxisAlignment.center,
-              children: [
-                catalog.name.text.lg.color(MyThemes.bluishColor).bold.make(),
-                catalog.desc.text.textStyle(context.captionStyle).make(),
-                10.heightBox,
-                ButtonBar(
-                  alignment: MainAxisAlignment.spaceBetween,
-                  buttonPadding: EdgeInsets.zero,   // didnt wanted the padding that was coming due to the alignment
-                  children: [
-                    "\$${catalog.price}".text.bold.xl.make(),
-                    ElevatedButton(
-                      onPressed: () {},
-                      style: ElevatedButton.styleFrom(
-                        backgroundColor: Colors.pink,
-                      ),
-                      child: "Buy".text.color(Colors.white).make(),
-                    ),
-                  ],
-                ).pOnly(right: 8.0),
-              ],
-            ),
-          ),
-        ],
-      ),
-    ).white.square(150).roundedLg.make().py(16); //p:padding, y:vertical
-  }
-}
-
-class CatalogImage extends StatelessWidget {
-  final String image;
-
-  const CatalogImage({super.key, required this.image});
-
-  @override
-  Widget build(BuildContext context) {
-    return Image.network(image).box.p8.rounded
-        .color(MyThemes.creamColor)
-        .make()
-        .w(200)
-        .p16(); //outside padding
-  }
-}
