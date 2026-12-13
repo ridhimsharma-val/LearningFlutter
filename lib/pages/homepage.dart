@@ -166,6 +166,7 @@ class CatalogItem extends StatelessWidget {
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 catalog.name.text.lg.color(MyThemes.bluishColor).bold.make(),
+                catalog.desc.text.textStyle(context.captionStyle).make(),
               ],
             ),
           ),
