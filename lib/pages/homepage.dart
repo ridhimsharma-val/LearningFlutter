@@ -168,6 +168,7 @@ class CatalogItem extends StatelessWidget {
                 catalog.name.text.lg.color(MyThemes.bluishColor).bold.make(),
                 catalog.desc.text.textStyle(context.captionStyle).make(),
                 ButtonBar(
+                  alignment: MainAxisAlignment.spaceBetween,
                   children: [
                     "\$${catalog.price}".text.bold.xl.make(),
                     ElevatedButton(
@@ -184,7 +185,7 @@ class CatalogItem extends StatelessWidget {
           ),
         ],
       ),
-    ).white.square(200).roundedLg.make().py(16); //p:padding, y:vertical
+    ).white.square(150).roundedLg.make().py(16); //p:padding, y:vertical
   }
 }
 
