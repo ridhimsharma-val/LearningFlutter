@@ -18,18 +18,14 @@ class HomeDetailPage extends StatelessWidget {
           children: [
             Hero(
               tag: Key(catalog.id.toString()),
-              child: SizedBox(
-                height: 400,
-                width: double.infinity,
-                child: Image.network(catalog.image, fit: BoxFit.contain).p16(),
-              ),
+              child: Image.network(catalog.image).h32(context),
             ),
             Expanded(
               child: VxArc(
                 height: 30.0,
                 arcType: VxArcType.convey,
                 edge: VxEdge.top,
-                child: Container(color: Colors.red),
+                child: Container(color: Colors.white),
               ),
             ),
           ],
