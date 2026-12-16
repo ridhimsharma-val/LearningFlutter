@@ -54,7 +54,9 @@ class _HomepageState extends State<Homepage> {
               if (CatalogModel.items.isNotEmpty)
                 CatalogList().expand()
               else
-                CircularProgressIndicator().centered().expand(),    //expanded to make it in center
+                CircularProgressIndicator()
+                    .centered()
+                    .expand(), //expanded to make it in center
             ],
           ),
         ),
@@ -62,8 +64,3 @@ class _HomepageState extends State<Homepage> {
     );
   }
 }
-
-
-
-
-

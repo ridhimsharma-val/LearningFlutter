@@ -25,7 +25,15 @@ class HomeDetailPage extends StatelessWidget {
                 height: 30.0,
                 arcType: VxArcType.convey,
                 edge: VxEdge.top,
-                child: Container(color: Colors.white),
+                child: Container(
+                  color: Colors.white,
+                  child: Column(
+                    children: [
+                      catalog.name.text.bold.color(MyThemes.bluishColor).make(),
+                      catalog.desc.text.textStyle(context.captionStyle).make(),
+                    ],
+                  ),
+                ),
               ),
             ),
           ],
