@@ -21,11 +21,12 @@ class HomeDetailPage extends StatelessWidget {
               child: SizedBox(
                 height: 400,
                 width: double.infinity,
-                child: Image.network(catalog.image, fit: BoxFit.contain),
+                child: Image.network(catalog.image, fit: BoxFit.contain).p16(),
               ),
             ),
+            Expanded(child: Container(color: Colors.red)),
           ],
-        ).p16(),
+        ),
       ),
     );
   }
