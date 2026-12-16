@@ -13,6 +13,18 @@ class HomeDetailPage extends StatelessWidget {
     return Scaffold(
       backgroundColor: MyThemes.creamColor,
       appBar: AppBar(),
+      bottomNavigationBar: ButtonBar(
+        alignment: MainAxisAlignment.spaceBetween,
+        buttonPadding: EdgeInsets.zero, // didnt wanted the padding that was coming due to the alignment
+        children: [
+          "\$${catalog.price}".text.bold.xl.make(),
+          ElevatedButton(
+            onPressed: () {},
+            style: ElevatedButton.styleFrom(backgroundColor: Colors.pink),
+            child: "Buy".text.color(Colors.white).make(),
+          ),
+        ],
+      ),
       body: SafeArea(
         bottom: false,
         child: Column(
