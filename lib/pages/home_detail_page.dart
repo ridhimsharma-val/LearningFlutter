@@ -14,6 +14,7 @@ class HomeDetailPage extends StatelessWidget {
       backgroundColor: MyThemes.creamColor,
       appBar: AppBar(),
       body: SafeArea(
+        bottom: false,
         child: Column(
           children: [
             Hero(
@@ -30,8 +31,12 @@ class HomeDetailPage extends StatelessWidget {
                   width: context.screenWidth,
                   child: Column(
                     children: [
-                      catalog.name.text.bold.color(MyThemes.bluishColor).make(),
-                      catalog.desc.text.textStyle(context.captionStyle).make(),
+                      catalog.name.text.xl4.bold
+                          .color(MyThemes.bluishColor)
+                          .make(),
+                      catalog.desc.text.xl
+                          .textStyle(context.captionStyle)
+                          .make(),
                     ],
                   ).py64(),
                 ),
