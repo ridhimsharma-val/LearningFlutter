@@ -27,12 +27,13 @@ class HomeDetailPage extends StatelessWidget {
                 edge: VxEdge.top,
                 child: Container(
                   color: Colors.white,
+                  width: context.screenWidth,
                   child: Column(
                     children: [
                       catalog.name.text.bold.color(MyThemes.bluishColor).make(),
                       catalog.desc.text.textStyle(context.captionStyle).make(),
                     ],
-                  ),
+                  ).py64(),
                 ),
               ),
             ),
