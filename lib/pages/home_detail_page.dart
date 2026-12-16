@@ -22,9 +22,9 @@ class HomeDetailPage extends StatelessWidget {
             onPressed: () {},
             style: ElevatedButton.styleFrom(backgroundColor: Colors.pink),
             child: "Buy".text.color(Colors.white).make(),
-          ),
+          ).wh(100, 50),
         ],
-      ),
+      ).p32(),
       body: SafeArea(
         bottom: false,
         child: Column(
