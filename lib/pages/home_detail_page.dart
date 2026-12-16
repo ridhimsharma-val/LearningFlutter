@@ -18,7 +18,11 @@ class HomeDetailPage extends StatelessWidget {
           children: [
             Hero(
               tag: Key(catalog.id.toString()),
-              child: Image.network(catalog.image),
+              child: SizedBox(
+                height: 400,
+                width: double.infinity,
+                child: Image.network(catalog.image, fit: BoxFit.contain),
+              ),
             ),
           ],
         ).p16(),
