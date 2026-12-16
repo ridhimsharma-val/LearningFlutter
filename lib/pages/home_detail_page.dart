@@ -24,7 +24,14 @@ class HomeDetailPage extends StatelessWidget {
                 child: Image.network(catalog.image, fit: BoxFit.contain).p16(),
               ),
             ),
-            Expanded(child: Container(color: Colors.red)),
+            Expanded(
+              child: VxArc(
+                height: 30.0,
+                arcType: VxArcType.convey,
+                edge: VxEdge.top,
+                child: Container(color: Colors.red),
+              ),
+            ),
           ],
         ),
       ),
