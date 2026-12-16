@@ -13,7 +13,10 @@ class HomeDetailPage extends StatelessWidget {
     return Scaffold(
       backgroundColor: MyThemes.creamColor,
       body: SafeArea(
-        child: Column(children: [Image.network(catalog.image)]).p16(),
+        child: Column(children:[
+          Hero(
+            tag: Key(catalog.id.toString()),
+            child: Image.network(catalog.image))]).p16(),
       ),
     );
   }

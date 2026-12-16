@@ -16,12 +16,19 @@ class CatalogList extends StatelessWidget {
       itemBuilder: (context, index) {
         final catalog = CatalogModel.items[index];
         return InkWell(
-          onTap: () => Navigator.push(context, MaterialPageRoute(builder: (context)=>HomeDetailPage(catalog: catalog))),
-          child: CatalogItem(catalog: catalog));
+          onTap: () => Navigator.push(
+            context,
+            MaterialPageRoute(
+              builder: (context) => HomeDetailPage(catalog: catalog),
+            ),
+          ),
+          child: CatalogItem(catalog: catalog),
+        );
       },
     );
   }
 }
+
 class CatalogItem extends StatelessWidget {
   final Item catalog;
 
@@ -32,7 +39,10 @@ class CatalogItem extends StatelessWidget {
     return VxBox(
       child: Row(
         children: [
-          CatalogImage(image: catalog.image),
+          Hero(
+            tag: Key(catalog.id.toString()),
+            child: CatalogImage(image: catalog.image),
+          ),
           Expanded(
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
@@ -43,7 +53,7 @@ class CatalogItem extends StatelessWidget {
                 10.heightBox,
                 ButtonBar(
                   alignment: MainAxisAlignment.spaceBetween,
-                  buttonPadding: EdgeInsets.zero,   // didnt wanted the padding that was coming due to the alignment
+                  buttonPadding: EdgeInsets.zero, // didnt wanted the padding that was coming due to the alignment
                   children: [
                     "\$${catalog.price}".text.bold.xl.make(),
                     ElevatedButton(
