@@ -12,11 +12,16 @@ class HomeDetailPage extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: MyThemes.creamColor,
+      appBar: AppBar(),
       body: SafeArea(
-        child: Column(children:[
-          Hero(
-            tag: Key(catalog.id.toString()),
-            child: Image.network(catalog.image))]).p16(),
+        child: Column(
+          children: [
+            Hero(
+              tag: Key(catalog.id.toString()),
+              child: Image.network(catalog.image),
+            ),
+          ],
+        ).p16(),
       ),
     );
   }
