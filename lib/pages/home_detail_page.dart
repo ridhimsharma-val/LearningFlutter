@@ -13,7 +13,7 @@ class HomeDetailPage extends StatelessWidget {
     return Scaffold(
       backgroundColor: MyThemes.creamColor,
       appBar: AppBar(),
-      bottomNavigationBar: Container(
+      bottomNavigationBar: Container(    // wrapped with container to give color
         color: Colors.white,
         child: ButtonBar(
           alignment: MainAxisAlignment.spaceBetween,

@@ -52,7 +52,7 @@ class _HomepageState extends State<Homepage> {
             children: [
               CatalogHeader(),
               if (CatalogModel.items.isNotEmpty)
-                CatalogList().expand()
+                CatalogList().p16().expand()
               else
                 CircularProgressIndicator()
                     .centered()
